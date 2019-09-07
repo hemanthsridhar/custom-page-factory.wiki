@@ -1,8 +1,7 @@
 There is also support to use **@SearchAll** just like **@FindAll**
 
 `@SearchAll(value = {`
-            
-`@SearchBy(locatorsFile = PageObjectsConfig.LANDING_PAGE, nameOfTheLocator = "allTextboxes"),`
+            @SearchBy(locatorsFile = PageObjectsConfig.LANDING_PAGE, nameOfTheLocator = "allTextboxes"),
             
 `@SearchBy(locatorsFile = PageObjectsConfig.LANDING_PAGE, nameOfTheLocator = "something1")})`
 
