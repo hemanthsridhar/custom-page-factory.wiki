@@ -1,4 +1,4 @@
-There is also support to use **@SearchAll** just like **@FindAll**
+* There is also support to use **@SearchAll** just like **@FindAll**
 
 `@SearchAll(value = {`
             
@@ -8,7 +8,7 @@ There is also support to use **@SearchAll** just like **@FindAll**
 
 `private List<WebElement> allTextboxes;`
     
-There is also support to use **@SearchBys** just like **@FindBys**
+* There is also support to use **@SearchBys** just like **@FindBys**
     
 `@SearchBys(value = {`
             
