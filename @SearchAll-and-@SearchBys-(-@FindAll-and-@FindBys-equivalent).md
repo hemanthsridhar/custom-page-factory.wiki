@@ -20,4 +20,4 @@
 
 
 
-**Next : **[Different-Locator-Types](https://github.com/hemanthsridhar/custom-page-factory/wiki/Different-Types-available-to-add-in-JSON)
+**Next:** [Different-Locator-Types](https://github.com/hemanthsridhar/custom-page-factory/wiki/Different-Types-available-to-add-in-JSON)
