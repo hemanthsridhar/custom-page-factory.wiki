@@ -21,7 +21,6 @@
 ## Then In the Page Objects class 
 
 `@SearchBy(locatorsFile = PageObjectsConfig.ERROR_MSG_PAGE, nameOfTheLocator = "forgottenPasswordLinkInAlert")`
-
 `private WebElement forgottenPasswordLinkInAlert;`
 
 * The locatorsFile value must be the path to the json
