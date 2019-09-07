@@ -26,3 +26,6 @@
 
 * The locatorsFile value must be the path to the json
 * The nameOfTheLocator value must be the same as the one provided in the json. In this case it is forgottenPasswordLinkInAlert
+
+
+[How to read from JSON to Page Factory](https://github.com/hemanthsridhar/custom-page-factory/wiki/How-to-read-from-JSON-to-Page-Factory)
