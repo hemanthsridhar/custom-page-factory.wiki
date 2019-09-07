@@ -26,3 +26,5 @@
 
 * The locatorsFile value must be the path to the json
 * The nameOfTheLocator value must be the same as the one provided in the json. In this case it is forgottenPasswordLinkInAlert
+
+[@SearchAll and @SearchBys](https://github.com/hemanthsridhar/custom-page-factory/wiki/@SearchAll-and-@SearchBys-(-@FindAll-and-@FindBys-equivalent))
